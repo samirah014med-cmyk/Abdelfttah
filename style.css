@@ -1,0 +1,419 @@
+*{
+ margin: 0px;
+ padding: 0px;   
+}
+.intro{
+background-repeat: no-repeat;
+height: 100vh;
+background-size: cover;
+background-image:url(./pexels-jule-253832-1007791.jpg);
+}
+
+.text{
+text-align: center;
+padding-top: 200px;
+}
+.text h1{
+font-size: 70px;
+}
+.text button{
+    color:black;
+    background-color: rgb(211, 193, 30);
+    font-size: 25px;
+    border-radius: 10px;
+}
+.text p{
+    color: rgb(255, 217, 0);
+}
+
+.SEC2 img{
+width: 450px;
+border-top-left-radius: 150px;
+border-bottom-left-radius: 150px;
+}
+.SEC2{
+  display: flex;  
+  justify-content: space-between;
+ background-color: black;
+ color: antiquewhite;
+ padding-top: 60px;
+ padding-left: 40px;
+ padding-bottom: 30px;
+
+}
+
+.thrd3{
+    display: flex;
+    background-color: black;
+    justify-content: space-around;
+}
+
+
+
+.thrd3 img{
+    width: 450px;
+border-top-right-radius: 150px;
+border-bottom-right-radius: 150px;
+margin-left: -150px;
+    
+}
+.text3{
+ background-color: black;
+ color: antiquewhite;
+ padding-top: 60px;
+ padding-left: 40px;
+ padding-bottom: 30px;
+}
+
+.fors4 img{
+width: 450px;
+border-top-left-radius: 150px;
+border-bottom-left-radius: 150px;
+}
+
+.fors4{
+  display: flex;  
+  justify-content: space-between;
+ background-color: black;
+ color: antiquewhite;
+ padding-top: 60px;
+ padding-left: 40px;
+ padding-bottom: 30px;
+ align-items: center;
+
+}
+
+.five5{
+    display: flex;
+    justify-content: space-around;
+     padding-top: 60px;
+    padding-left: 40px;
+    padding-bottom: 30px;
+    align-items: center;
+    background-color: black;
+}
+.text5{
+    color: antiquewhite;
+}
+.text6{
+  color: antiquewhite;   
+  padding: 20px;
+}
+.text5 button{
+ background-color: yellow;
+ color: rgb(24, 23, 23);
+ padding: 10px;
+ padding-left: 25px;
+ padding-right: 25px;
+
+}
+
+.card1{
+    width: 240px;
+    background-repeat: no-repeat;
+    height: 400px;
+    background-size: cover;
+    border-radius: 8px;
+    text-align: center;
+   background-image:url(./pexels-jasmine-xie-159587902-10836116.jpg) ; 
+}
+.card1 h4{
+padding-top: 366px;
+}
+
+.card2{
+    width: 240px;
+    background-repeat: no-repeat;
+    height: 400px;
+    background-size: cover;
+    border-radius: 8px;
+    text-align: center;
+background-image: url(./pexels-peter-xie-371876898-34613802.jpg);
+ margin-right: 130px;
+}
+ .card2 h4{
+   padding-top: 366px;
+   color: aliceblue; 
+ }
+
+.card3{
+       width: 300px;
+    background-repeat: no-repeat;
+    height: 400px;
+    background-size: cover;
+    border-radius: 8px;
+    text-align: center; 
+ background-image: url(./pexels-eberhardgross-1366919.jpg);
+ z-index: 2;
+ position: absolute;
+ box-shadow: 5px 10px 60px 30px rgb(64, 65, 64);
+}
+
+.card3 h4{
+   padding-top: 366px;
+   color: aliceblue;   
+
+}
+
+.card4{
+   width: 240px;
+    background-repeat: no-repeat;
+    height: 400px;
+    background-size: cover;
+    border-radius: 8px;
+    text-align: center;   
+ background-image: url(./pexels-eberhardgross-1670187.jpg);
+margin-left: 130px;
+}
+
+.card4 h4{
+      padding-top: 366px;
+   color: aliceblue;  
+}
+
+.card5{
+    width: 240px;
+    background-repeat: no-repeat;
+    height: 400px;
+    background-size: cover;
+    border-radius: 8px;
+    text-align: center;  
+    background-image: url(./pexels-eberhardgross-1624496.jpg);
+}
+
+.card5 h4{
+       padding-top: 366px;
+   color: aliceblue;    
+}
+
+.six6{
+ display: flex;
+ justify-content: space-around;
+ padding: 30px;
+ background-color: black;
+
+ 
+}
+
+.seven7{
+    text-align: center;
+    background-color: black;
+}
+
+.seven7 h1{
+ color: aliceblue; 
+}
+
+.seven7 p{
+color: aliceblue;  
+}
+
+.eght8{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 0px;
+    
+}
+
+i{
+    color: rgb(184, 199, 49);
+    font-size: 70px;
+}
+
+.seven7{
+    padding: 50px 10px;
+}
+
+.eght8 h3{
+    color: antiquewhite;
+    margin-top: 30px;
+}
+
+.nine9{
+  
+  text-align: center;
+  background-image: url(./pexels-a-soheil-2154370577-34908249.jpg);
+  background-size: cover;
+  padding: 30px;
+
+}
+
+.nine9 h2{
+    color: antiquewhite;
+}
+
+.nine9 p{
+   color: antiquewhite;
+} 
+
+.nine9 button{
+  color:black;
+    background-color: rgb(211, 193, 30);
+    font-size: 25px;
+    border-radius: 10px;
+    padding: 5px;   
+}
+
+.ten10{
+display: flex;  
+  justify-content: space-around;
+ background-color: black;
+ color: antiquewhite;
+ align-items: center;
+ padding: 15px;
+}
+
+.ten10 .ten1 input{
+ border-radius: 10px;
+ padding: 6px;
+}
+
+.ten3 i{
+ font-size: 20px;
+}
+
+.elven11{
+background-color: black;
+color: aliceblue;
+text-align: center;
+padding: 15px;
+}
+
+.one1{
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+ text-align: center;
+ background-color: black;
+ height: 100vh;
+}
+
+.tow2 {
+background-color: aliceblue;
+padding: 15px;
+width: 300px;
+border-radius: 15px;
+}
+
+.tow2 h2{
+padding: 9px;
+font-size: 30px;
+}
+
+.tow2 p{
+padding: 5px;
+}
+.tow2 button{
+    color: rgb(228, 76, 38);
+    background-color: black;
+    font-size: 15px;
+    padding: 7px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+
+.three3{
+ background-color: aliceblue;
+padding: 15px;
+width: 300px;
+border-radius: 15px; 
+}
+
+.three3 h2{
+   padding: 9px;
+font-size: 30px; 
+}
+
+.three3 p{
+   padding: 5px; 
+}
+.three3 button{
+     color: rgb(228, 76, 38);
+    background-color: black;
+    font-size: 15px;
+    padding: 7px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+
+.four4{
+background-color: aliceblue;
+padding: 15px;
+width: 300px;
+border-radius: 15px; 
+}
+
+.four4 h2{
+   padding: 9px;
+font-size: 30px; 
+
+}
+
+.four4 p{
+    padding: 5px; 
+}
+
+.four4 button{
+    color: rgb(228, 76, 38);
+    background-color: black;
+    font-size: 15px;
+    padding: 7px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.aya{
+    padding-top: 20px;
+        background-color: black;
+    text-align: center;
+    color: aliceblue;
+}
+.aya h1{
+    font-size: 60px;
+}
+
+.color{
+    background-color:black;
+    padding: 0px 200px 200px 200px;
+}
+.form1{
+    background-color: aliceblue;
+   padding: 50px;
+   border-radius: 20px;
+
+}
+
+.form1 h1{
+ font-size: 60px;
+}
+.dive{
+display: flex;
+ justify-content: space-around;
+ align-items: center;
+
+}
+input{
+background-color: rgb(211, 210, 210);
+width: 100%;
+padding: 8px;
+border-radius: 15px;
+
+}
+button{
+border-radius: 10px;
+background-color: rgb(174, 65, 65);
+padding: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
